@@ -1,0 +1,253 @@
+{
+ "n_train": 339,
+ "n_val": 48,
+ "n_test": 97,
+ "epochs": 100,
+ "best_epoch": 58,
+ "train_hours": 27.743279765049614,
+ "thresholds": {
+  "WT": 0.45,
+  "TC": 0.3,
+  "ET": 0.45
+ },
+ "min_et": 0,
+ "patch": [
+  80,
+  96,
+  80
+ ],
+ "final_model": "stages 1 + 2 averaged",
+ "postprocessing": {
+  "wt_frac": 0.2,
+  "et_min_cc": 0,
+  "min_et": 0,
+  "nest": true
+ },
+ "val_postprocessing": {
+  "no post-processing": {
+   "WT": 0.8858090468605561,
+   "TC": 0.8410905917753161,
+   "ET": 0.8225956351447703,
+   "mean": 0.8498317579268808
+  },
+  "nesting only": {
+   "WT": 0.8858090468605561,
+   "TC": 0.8417308118584558,
+   "ET": 0.822706758688172,
+   "mean": 0.8500822058023946
+  },
+  "chosen post-processing": {
+   "WT": 0.8887328921896934,
+   "TC": 0.8420434008234224,
+   "ET": 0.8229670526197346,
+   "mean": 0.8512477818776167
+  }
+ },
+ "finetune": {
+  "epochs": 16,
+  "best_epoch": 10,
+  "hours": 11.659449051221213,
+  "val_best": 0.8425761204703646,
+  "stage1_val_1mm": {
+   "WT": 0.8710848321494963,
+   "TC": 0.8273228380088895,
+   "ET": 0.787817822098777
+  }
+ },
+ "tuned": {
+  "stage 1": {
+   "thresholds": {
+    "WT": 0.3,
+    "TC": 0.5,
+    "ET": 0.5
+   },
+   "min_et": 0
+  },
+  "stage 2": {
+   "thresholds": {
+    "WT": 0.45,
+    "TC": 0.3,
+    "ET": 0.4
+   },
+   "min_et": 0
+  },
+  "stages 1 + 2 averaged": {
+   "thresholds": {
+    "WT": 0.45,
+    "TC": 0.3,
+    "ET": 0.45
+   },
+   "min_et": 0
+  }
+ },
+ "test": {
+  "WT": {
+   "dice": [
+    0.8918160421885566,
+    0.8759467024166664,
+    0.9066966876898163
+   ],
+   "dice_median": 0.9218215799790309,
+   "hd95_median": [
+    4.123105525970459,
+    3.605551242828369,
+    5.099019527435303
+   ],
+   "hd95_mean": 9.207694120013837
+  },
+  "TC": {
+   "dice": [
+    0.8189121691588647,
+    0.785690611387316,
+    0.8484678681694812
+   ],
+   "dice_median": 0.8809396225868587,
+   "hd95_median": [
+    5.196152210235596,
+    4.4721360206604,
+    6.082756042480469
+   ],
+   "hd95_mean": 7.5753198431939195
+  },
+  "ET": {
+   "dice": [
+    0.7408066840162706,
+    0.6848447030555928,
+    0.7920110800335072
+   ],
+   "dice_median": 0.8570312194740749,
+   "hd95_median": [
+    3.0,
+    2.2360680103302,
+    4.0
+   ],
+   "hd95_mean": 31.164554538530172
+  }
+ },
+ "test_mean_dice": [
+  0.8171782984545639,
+  0.7873591086141993,
+  0.8438633929082779
+ ],
+ "single": {
+  "WT": 0.8764056209123652,
+  "TC": 0.7943737720424948,
+  "ET": 0.7075749163173166,
+  "mean": 0.7927847697573922
+ },
+ "stage1_tuned": {
+  "WT": 0.8869319966942562,
+  "TC": 0.8065116311414865,
+  "ET": 0.7240865722374971,
+  "mean": 0.8058434000244131
+ },
+ "no_postprocessing": {
+  "WT": 0.8909765653393725,
+  "TC": 0.818188375067954,
+  "ET": 0.7405488291590845,
+  "mean": 0.816571256522137
+ },
+ "no_postprocessing_hd95_mean": {
+  "WT": 13.042569892922627,
+  "TC": 9.287703838545022,
+  "ET": 31.400827018600147
+ },
+ "et_sensitivity_posthoc": [
+  {
+   "minimum ET (voxels)": 0,
+   "ET-empty patients correct": "0 of 4",
+   "patients with real ET erased": 0,
+   "mean ET Dice": 0.7408,
+   "mean of 3": 0.8172
+  },
+  {
+   "minimum ET (voxels)": 25,
+   "ET-empty patients correct": "1 of 4",
+   "patients with real ET erased": 1,
+   "mean ET Dice": 0.7509,
+   "mean of 3": 0.8206
+  },
+  {
+   "minimum ET (voxels)": 50,
+   "ET-empty patients correct": "1 of 4",
+   "patients with real ET erased": 1,
+   "mean ET Dice": 0.7509,
+   "mean of 3": 0.8206
+  },
+  {
+   "minimum ET (voxels)": 100,
+   "ET-empty patients correct": "1 of 4",
+   "patients with real ET erased": 1,
+   "mean ET Dice": 0.7509,
+   "mean of 3": 0.8206
+  },
+  {
+   "minimum ET (voxels)": 200,
+   "ET-empty patients correct": "3 of 4",
+   "patients with real ET erased": 3,
+   "mean ET Dice": 0.765,
+   "mean of 3": 0.8252
+  },
+  {
+   "minimum ET (voxels)": 300,
+   "ET-empty patients correct": "4 of 4",
+   "patients with real ET erased": 3,
+   "mean ET Dice": 0.7753,
+   "mean of 3": 0.8287
+  },
+  {
+   "minimum ET (voxels)": 500,
+   "ET-empty patients correct": "4 of 4",
+   "patients with real ET erased": 4,
+   "mean ET Dice": 0.7695,
+   "mean of 3": 0.8267
+  },
+  {
+   "minimum ET (voxels)": 750,
+   "ET-empty patients correct": "4 of 4",
+   "patients with real ET erased": 4,
+   "mean ET Dice": 0.7695,
+   "mean of 3": 0.8267
+  },
+  {
+   "minimum ET (voxels)": 1000,
+   "ET-empty patients correct": "4 of 4",
+   "patients with real ET erased": 8,
+   "mean ET Dice": 0.7421,
+   "mean of 3": 0.8176
+  }
+ ],
+ "n_dice_ge_090": {
+  "WT": 59,
+  "TC": 38,
+  "ET": 21
+ },
+ "val": {
+  "stage 1, single pass": {
+   "WT": 0.8710842412246484,
+   "TC": 0.8273258039901684,
+   "ET": 0.7878103486615248,
+   "mean": 0.8287401312921139
+  },
+  "stage 1, TTA + tuned": {
+   "WT": 0.8808612491603248,
+   "TC": 0.8275502898233377,
+   "ET": 0.7927143336688361,
+   "mean": 0.8337086242174996
+  },
+  "stage 2, TTA + tuned": {
+   "WT": 0.880255326664433,
+   "TC": 0.83638989332241,
+   "ET": 0.8213248044391186,
+   "mean": 0.8459900081419871
+  },
+  "stages 1 + 2 averaged, TTA + tuned": {
+   "WT": 0.8858090468605561,
+   "TC": 0.8410905917753161,
+   "ET": 0.8225956351447703,
+   "mean": 0.8498317579268808
+  }
+ },
+ "et_empty_test": 4,
+ "et_empty_correct": 0
+}
