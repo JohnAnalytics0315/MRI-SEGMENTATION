@@ -1,0 +1,21 @@
+# Dataset (7.6 GB, downloaded by the notebook) and its archive
+data/
+*.tar
+*.nii
+*.nii.gz
+._*
+
+# Notebook cache: preprocessed volumes, checkpoints, probability maps
+mri_cache/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
